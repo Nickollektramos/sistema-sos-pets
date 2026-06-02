@@ -1,9 +1,8 @@
 # Sistema SOS Pets
 
-O **Sistema SOS Pets** é uma aplicação Full Stack desenvolvida para a gestão de clínicas veterinárias. O sistema facilita o controlo de pacientes (pets), tutores, funcionários, serviços e agendamento de atendimentos.
+O **Sistema SOS Pets** é uma aplicação Full Stack desenvolvida para a gestão de clínicas veterinárias. O sistema facilita o controle de pacientes (pets), tutores, funcionários, serviços e agendamento de atendimentos.
 
 O projeto é composto por uma API REST robusta no backend e uma interface moderna no frontend.
-# https://sospets.onrender.com
 
 ## Tecnologias Utilizadas
 
@@ -24,13 +23,13 @@ O projeto é composto por uma API REST robusta no backend e uma interface modern
 
 ## Funcionalidades
 
-O sistema permite o registo e gestão (CRUD) das seguintes entidades:
+O sistema permite o registro e gestão (CRUD) das seguintes entidades:
 
 * **Tutores:** Cadastro de proprietários.
 * **Animais:** Gestão de pacientes (incluindo porte, espécie, cor).
-* **Atendimentos:** Registo de consultas e procedimentos veterinários.
+* **Atendimentos:** Registro de consultas e procedimentos veterinários.
 * **Clínicas:** Administração das unidades de atendimento.
-* **Funcionários:** Cadastro da equipa (veterinários, rececionistas, etc.).
+* **Funcionários:** Cadastro da equipe (veterinários, recepcionistas, etc.).
 * **Serviços:** Catálogo de serviços oferecidos pela clínica.
 * **Relatórios:** Visualização consolidada das atividades.
 
@@ -46,16 +45,18 @@ sistema-sos-pets/
 │   └── pom.xml         # Dependências Maven
 │
 └── sospets-react/      # Interface React
-    ├── public/         # Ficheiros estáticos
+    ├── public/         # Arquivos estáticos
     ├── src/            # Componentes e Páginas (Pages)
     └── package.json    # Dependências Node
 ````
 
 -----
 
-## Como Executar o Projeto
+## Demonstração
 
-Apenas acesse o link: https://sospets.onrender.com
+A aplicação pode ser acessada em:
+
+https://sospets.onrender.com
 
 -----
 
@@ -65,3 +66,21 @@ As configurações da aplicação encontram-se em `backend/src/main/resources/ap
 O projeto possui perfis configurados (`application-local.properties` e `application-prod.properties`) para facilitar a troca entre ambiente de desenvolvimento e produção.
 
 -----
+
+## Equipe e Contribuições
+
+Este projeto foi desenvolvido em equipe como atividade acadêmica.
+
+### Integrantes
+
+* Nickolle Ramos
+* Yago Nascimento
+
+### Minha participação
+
+Participei principalmente do desenvolvimento do backend da aplicação utilizando Java e Spring Boot, contribuindo para a implementação de funcionalidades da API REST, modelagem das entidades, regras de negócio e persistência de dados.
+
+Também colaborei com ajustes pontuais no frontend React, realizando correções de interface, melhorias de usabilidade e revisão de textos apresentados ao usuário.
+
+Além do desenvolvimento, participei das etapas de testes, validação das funcionalidades e integração entre frontend e backend.
+
